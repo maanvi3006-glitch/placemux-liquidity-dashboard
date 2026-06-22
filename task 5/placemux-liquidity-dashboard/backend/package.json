@@ -1,0 +1,26 @@
+{
+  "name": "placemux-liquidity-dashboard-backend",
+  "version": "1.0.0",
+  "description": "PlaceMux Liquidity Dashboard Backend",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "lint": "eslint .",
+    "format": "prettier --write ."
+  },
+  "dependencies": {
+    "express": "^4.18.0",
+    "dotenv": "^16.3.0",
+    "cors": "^2.8.5",
+    "mongoose": "^8.0.0",
+    "axios": "^1.6.0",
+    "jsonwebtoken": "^9.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0",
+    "eslint": "^8.55.0",
+    "prettier": "^3.1.0"
+  }
+}
